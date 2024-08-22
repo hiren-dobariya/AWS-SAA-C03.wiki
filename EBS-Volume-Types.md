@@ -36,3 +36,12 @@
   <li><strong>Cold HDD (sc1):</strong> Use for data infrequently accessed</li>
   <li>Max IOPS 250 and max throughout 250 MB</li>
 </ul>
+
+<h3>EBS Multi-Attached - io1/io2 family </h3>
+<ul>
+  <li>Attached the same EBS volume to multiple EC2 instance within same AZ</li>
+  <li>Use case : Achieve higher application availability in clustered Linux application</li>
+  <li>Application must manage concurrent write operation</li>
+  <li>Volume can attached max 16 instance at a time</li>
+  <li>Must use a file system that clusterd aware </li>
+</ul>
