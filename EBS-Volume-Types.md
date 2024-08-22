@@ -26,3 +26,13 @@
   <li>Max IOPS 256000 with IOPS:GB ratio of 1000:1</li>
   <li>EBS support multi attached</li>
 </ul>
+
+<strong>HDD:</strong>
+<ul>
+  <li>Can not be use as root volume</li>
+  <li>125 GB to 16TB</li>
+  <li><strong>Throughput optimize HDD (st1):</strong> Use for Bigdata, Data warehouses, log processing</li>
+  <li> Max IOPS 500, max throughout 500MB</li>
+  <li><strong>Cold HDD (sc1):</strong> Use for data infrequently accessed</li>
+  <li>Max IOPS 250 and max throughout 250 MB</li>
+</ul>
